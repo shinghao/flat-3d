@@ -43,10 +43,9 @@ window.BTO_VERSIONS = [
     note: 'King bed, wrap-around wardrobe, curtains, TV wall, plush sofa, study, guest room (wall bed), shoe cabinet, hidden storeroom door · Modern Minimal',
     finishes: { wall: '#f4f3ef', floor: { bedroom: '#d9d7d2', living: '#e2e0db' } },
     // Service yard: HDB hands it over open; add a window (needs a permit, done by the window supplier)
-    removeWalls: ['yard-parapet', 'br3-corridor'],
+    removeWalls: ['yard-parapet'],
     addWalls: [
-      [3768, 6945, 3768, 9595, 200, [win(7050, 9490, 1000, 2450)]],            // service-yard window
-      [6170, 3875, 9120, 3875, 120, [door(6300, 7150, 2100, -1, 'flush', true)]]  // study door hinged on the other side
+      [3768, 6945, 3768, 9595, 200, [win(7050, 9490, 1000, 2450)]]             // service-yard window
     ],
     furniture: [
       // MAIN BEDROOM — headboard on the solid wall shared with bedroom 2, away from the hot west wall
@@ -69,7 +68,7 @@ window.BTO_VERSIONS = [
       // BEDROOM 2 — GUEST ROOM: queen wall bed on the master-bedroom-side wall, folds out toward bedroom 3. Rest of the room free for daily use (TBD).
       { type: 'wallbed', name: 'Queen wall bed – guest room, flush wall-colour panels', x: 3535, y: 1170, w: 1740, d: 450, h: 2600, rot: 270, bedLength: 2100, color: '#eeebe5' },
       // BEDROOM 3 — STUDY for two. Desks on the Bedroom 2 wall (quiet, daylight from the side, window clear); full-length closed cabinet on the living-room wall.
-      // Two motorised desks butted together, no gap (Shing 140 cm, dual 27"; partner 120 cm, one 27"), each with its own height. Ends ~95 cm before the door wall; door re-hung.
+      // Two motorised desks butted together, no gap (Shing 140 cm, dual 27"; partner 120 cm, one 27"), each with its own height. Ends ~95 cm before the door wall; HDB's study door opens against this wall and clears the desk end.
       { room: 'study', type: 'standdesk', name: 'Shing – motorised standing desk 140 × 70', x: 6580, y: 950, w: 1400, d: 700, h: 740, rot: 270, color: '#e9e8e4' },
       { room: 'study', type: 'standdesk', name: 'Partner – motorised standing desk 120 × 70 (butted, no gap)', x: 6580, y: 2250, w: 1200, d: 700, h: 740, rot: 270, color: '#e9e8e4' },
       { room: 'study', type: 'monitor', name: 'Shing – 27" monitor (left) on dual arm', x: 6390, y: 1260, z: 900, w: 615, d: 40, h: 365, arm: 160, rot: 258 },

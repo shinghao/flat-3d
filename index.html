@@ -134,7 +134,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 <script>window.door=(a,b,hi=2100,sw=0,kind='flush',hb=false)=>({a,b,lo:0,hi,sw,kind,hb});window.win=(a,b,lo=900,hi=2200)=>({a,b,lo,hi,w:1});</script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
-<script src="versions.js?v=1795853115"></script>
+<script src="versions.js?v=1795880581"></script>
 <script>
 {
 // =================== SHELL (from the HDB plan, mm) ===================
@@ -164,11 +164,11 @@ const SHELL_WALLS=[
   [6170,0,9120,0,S,[win(6300,8250)]],
   [0,0,0,4995,S],
   [0,4995,1323,4995,S],
-  [3250,0,3250,4995,P,[door(4050,4900,2100,-1)],H,'mb-br2'],
+  [3250,0,3250,4995,P,[door(4050,4900,2100,1)],H,'mb-br2'],
   [6170,0,6170,3875,P,[],H,'br2-br3'],
   [9120,0,9120,1130,S],
   [9120,1130,9120,3875,P,[],H,'br3-living'],
-  [3250,3875,6170,3875,P,[door(5050,5900,2100,-1)],H,'br2-corridor'],
+  [3250,3875,6170,3875,P,[door(5250,6100,2100,-1,'flush',true)],H,'br2-corridor'],
   [6170,3875,9120,3875,P,[door(6300,7150,2100,-1)],H,'br3-corridor'],
   [9120,1130,14470,1130,S,[win(9300,11930),win(12030,14300)]],
   [14470,1130,14470,8575,S],
@@ -178,9 +178,9 @@ const SHELL_WALLS=[
   [9650,8450,11870,8450,S,[door(10250,11250,2100,-1,'timber')]],
   [9650,6945,9650,9595,S],
   [4318,9595,9650,9595,S,[win(6050,7550,1050,2200)]],
-  [5838,6945,5838,9595,P,[door(7950,8700,2100,-1)],H,'kitchen-yard'],
+  [5838,6945,5838,9595,P,[door(8250,9050,2100,-1,'bifold')],H,'kitchen-yard'],
   [1323,4995,1323,6945,S],
-  [1323,4995,5838,4995,P,[door(2450,3150,2100,1),door(5050,5750,2100,1)],H,'bath-top'],
+  [1323,4995,5838,4995,P,[door(2450,3150,2100,1,'bifold'),door(5050,5750,2100,1,'bifold')],H,'bath-top'],
   [3913,4995,3913,6945,P,[],H,'bath-divider'],
   [5838,4995,5838,6945,S],
   [1323,6945,5838,6945,P,[win(2300,2900,1500,2100)],H,'bath-bottom'],
@@ -246,12 +246,18 @@ function buildWalls(list){
           sl.position.set(hz?m((o.a+o.b)/2):m(c)+sd*m(t/2+20),m(o.lo)-0.0125,hz?m(c)+sd*m(t/2+20):m((o.a+o.b)/2));sl.receiveShadow=true;wallGroup.add(sl)}}
       else if(o.kind){ // door leaf
         const L=o.b-o.a,dc=DOOR_COL[o.kind]||DOOR_COL.flush,mat=new THREE.MeshLambertMaterial({color:dc});
+        if(o.kind==='bifold'){const half=L/2-5,th=THREE.MathUtils.degToRad(55),piv=new THREE.Group();piv.position.set(hz?m(o.a):m(c),0,hz?m(c):m(o.a));
+          const mk=()=>{const g=new THREE.Group(),lf=new THREE.Mesh(new THREE.BoxGeometry(m(half),m(o.hi-10),0.03),mat);lf.position.set(m(half/2),m(o.hi/2),0);lf.castShadow=true;g.add(lf);
+            const e=new THREE.LineSegments(new THREE.EdgesGeometry(lf.geometry),edgeMat);e.position.copy(lf.position);g.add(e);return g};
+          const p1=mk(),p2=mk(),sg=(hz?-1:1)*o.sw;p1.rotation.y=sg*th;p2.position.set(m(half),0,0);p2.rotation.y=-2*sg*th;p1.add(p2);piv.add(p1);
+          piv.rotation.y=hz?0:-Math.PI/2;wallGroup.add(piv)}
+        else{
         const leaf=new THREE.Mesh(new THREE.BoxGeometry(m(L-10),m(o.hi-10),0.04),mat);leaf.castShadow=leaf.receiveShadow=true;
         const piv=new THREE.Group(),ha=o.hb?o.b:o.a;piv.position.set(hz?m(ha):m(c),0,hz?m(c):m(ha));
         leaf.position.set(m(o.hb?-L/2:L/2),m(o.hi/2),0);piv.add(leaf);
         const el=new THREE.LineSegments(new THREE.EdgesGeometry(leaf.geometry),edgeMat);el.position.copy(leaf.position);piv.add(el);
         const hd=new THREE.Mesh(new THREE.BoxGeometry(0.12,0.02,0.06),handleMat);hd.position.set(m(o.hb?-(L-90):L-90),1.0,0);piv.add(hd);
-        const base=hz?0:-Math.PI/2;piv.rotation.y=base+(o.sw?(hz?o.sw*-Math.PI/2:o.sw*Math.PI/2)*0.92*(o.hb?-1:1):0);wallGroup.add(piv)}
+        const base=hz?0:-Math.PI/2;piv.rotation.y=base+(o.sw?(hz?o.sw*-Math.PI/2:o.sw*Math.PI/2)*0.92*(o.hb?-1:1):0);wallGroup.add(piv)}}
       cur=o.b;
     }
     piece(cur,e,0,h);
