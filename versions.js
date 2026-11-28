@@ -79,12 +79,9 @@ window.BTO_VERSIONS = [
       { room: 'study', type: 'monitor', name: 'Partner – 27" monitor on arm', x: 6390, y: 2250, z: 900, w: 615, d: 40, h: 365, arm: 160, rot: 270 },
       { room: 'study', type: 'box', name: 'Keyboard', x: 6760, y: 2250, z: 743, w: 440, d: 140, h: 25, rot: 270, color: '#e6e6e3' },
       { room: 'study', type: 'officechair', name: 'Ergonomic chair (mesh, headrest)', x: 7300, y: 2250, w: 680, d: 680, h: 1250, rot: 90, color: '#8c9096' },
-      // Chill / nap daybed along the door wall (door to corner): low platform, thick mattress, back cushions against the wall
-      { room: 'study', type: 'cabinet', name: 'Daybed base 180 × 80 (low platform)', x: 8120, y: 3415, w: 1800, d: 800, h: 300, rot: 180, color: '#e4e2dd' },
-      { room: 'study', type: 'cushion', name: 'Daybed mattress', x: 8120, y: 3415, z: 300, w: 1780, d: 780, h: 160, rot: 180, color: '#ece8e1' },
-      { room: 'study', type: 'cushion', name: 'Back cushion', x: 7680, y: 3720, z: 460, w: 820, d: 160, h: 420, rot: 180, color: '#d4cec4' },
-      { room: 'study', type: 'cushion', name: 'Back cushion', x: 8560, y: 3720, z: 460, w: 820, d: 160, h: 420, rot: 180, color: '#d4cec4' },
-      { room: 'study', type: 'cushion', name: 'Pillow', x: 8790, y: 3420, z: 460, w: 500, d: 300, h: 140, rot: 90, color: '#f5f3ef' },
+      // Lounge corner: compact plush sofa along the door wall (low arms, long enough to lie across), facing desks + window; rug in front
+      { room: 'study', type: 'sofa', style: 'soft', seats: 2, name: 'Study sofa – compact plush 2-seater, 180 cm (low arms, nap-friendly)', x: 8120, y: 3390, w: 1800, d: 850, h: 720, rot: 180, color: '#e3ded5' },
+      { room: 'study', type: 'rug', name: 'Rug', x: 8000, y: 2550, w: 1600, d: 1000, rot: 0, color: '#d8d4cc' },
       { room: 'study', type: 'wardrobe', name: 'Study cabinet – floor to ceiling, closed, 35 cm deep', x: 8845, y: 1525, w: 2850, d: 350, h: 2600, rot: 90, color: '#eeebe5' },
       // LIVING — TV on the long east wall; sofa placed for ~2.5 m eye-to-screen (65" 4K)
       { type: 'tv', name: 'Low TV ledge + wall-mounted 65" TV', x: 14190, y: 3930, w: 1800, d: 360, h: 300, rot: 90, color: '#dcdcd9' },
