@@ -78,13 +78,13 @@ window.BTO_VERSIONS = [
       { room: 'study', type: 'monitor', name: 'Partner – 27" monitor on arm', x: 6390, y: 2250, z: 900, w: 615, d: 40, h: 365, arm: 160, rot: 270 },
       { room: 'study', type: 'box', name: 'Keyboard', x: 6760, y: 2250, z: 743, w: 440, d: 140, h: 25, rot: 270, color: '#e6e6e3' },
       { room: 'study', type: 'officechair', name: 'Ergonomic chair (mesh, headrest)', x: 7300, y: 2250, w: 680, d: 680, h: 1250, rot: 90, color: '#8c9096' },
-      // Window seat for partner: built-in bench under the north window, desk end to cabinet, drawers below, thick cushion. Roller blind instead of curtain.
-      { room: 'study', type: 'cabinet', name: 'Window seat – built-in bench 172 × 45, drawers below', x: 7800, y: 325, w: 1720, d: 450, h: 420, rot: 0, color: '#eeebe5' },
-      { room: 'study', type: 'cushion', name: 'Seat cushion', x: 7800, y: 325, z: 420, w: 1700, d: 440, h: 100, rot: 0, color: '#d9d4cb' },
-      { room: 'study', type: 'cushion', name: 'Back cushion', x: 8570, y: 330, z: 520, w: 400, d: 140, h: 420, rot: 90, color: '#cfc8bd' },
+      // Window seat for partner: built-in bench across the whole window wall (desk end to side wall); cabinet starts after it, drawers below, thick cushion. Roller blind instead of curtain.
+      { room: 'study', type: 'cabinet', name: 'Window seat – built-in bench 208 × 45, drawers below', x: 7980, y: 325, w: 2080, d: 450, h: 420, rot: 0, color: '#eeebe5' },
+      { room: 'study', type: 'cushion', name: 'Seat cushion', x: 7980, y: 325, z: 420, w: 2060, d: 440, h: 100, rot: 0, color: '#d9d4cb' },
+      { room: 'study', type: 'cushion', name: 'Back cushion', x: 8930, y: 330, z: 520, w: 400, d: 140, h: 420, rot: 90, color: '#cfc8bd' },
       { room: 'study', type: 'cushion', name: 'Throw pillow', x: 7150, y: 300, z: 520, w: 420, d: 130, h: 380, rot: 270, color: '#bfb7aa' },
       { room: 'study', type: 'box', name: 'Roller blind (rolled up)', x: 7275, y: 140, z: 2230, w: 2000, d: 70, h: 70, rot: 0, color: '#e4e1db' },
-      { room: 'study', type: 'wardrobe', name: 'Study cabinet – full length, floor to ceiling, closed', x: 8860, y: 1957, w: 3715, d: 400, h: 2600, rot: 90, color: '#eeebe5' },
+      { room: 'study', type: 'wardrobe', name: 'Study cabinet – floor to ceiling, closed, 35 cm deep (starts after the window seat)', x: 8845, y: 2188, w: 3255, d: 350, h: 2600, rot: 90, color: '#eeebe5' },
       // LIVING — TV on the long east wall; sofa placed for ~2.5 m eye-to-screen (65" 4K)
       { type: 'tv', name: 'Low TV ledge + wall-mounted 65" TV', x: 14190, y: 3930, w: 1800, d: 360, h: 300, rot: 90, color: '#dcdcd9' },
       { type: 'sofa', style: 'soft', seats: 3, name: 'Plush 3-seater sofa', x: 11935, y: 3930, w: 2400, d: 1050, h: 760, rot: 270, color: '#e3e0da' }
