@@ -79,7 +79,10 @@ window.BTO_VERSIONS = [
       { room: 'study', type: 'monitor', name: 'Partner – 27" monitor on arm', x: 6390, y: 2250, z: 900, w: 615, d: 40, h: 365, arm: 160, rot: 270 },
       { room: 'study', type: 'box', name: 'Keyboard', x: 6760, y: 2250, z: 743, w: 440, d: 140, h: 25, rot: 270, color: '#e6e6e3' },
       { room: 'study', type: 'officechair', name: 'Ergonomic chair (mesh, headrest)', x: 7300, y: 2250, w: 680, d: 680, h: 1250, rot: 90, color: '#8c9096' },
-      { room: 'study', type: 'wardrobe', name: 'Study cabinet – full length, floor to ceiling, closed, 35 cm deep', x: 8845, y: 1957, w: 3715, d: 350, h: 2600, rot: 90, color: '#eeebe5' },
+      { room: 'study', type: 'sofa', style: 'soft', seats: 1, name: 'Chill corner – plush lounge armchair', x: 8180, y: 3330, w: 850, d: 850, h: 820, rot: 180, color: '#d9d3c8' },
+      { room: 'study', type: 'table', name: 'Small side table', x: 7520, y: 3250, w: 400, d: 400, h: 500, rot: 0, color: '#e2e1dd' },
+      { room: 'study', type: 'lamp', name: 'Floor reading lamp', x: 7520, y: 3650, w: 340, d: 340, h: 1550, rot: 0, color: '#efece6' },
+      { room: 'study', type: 'wardrobe', name: 'Study cabinet – floor to ceiling, closed, 35 cm deep (stops before chill corner)', x: 8845, y: 1475, w: 2750, d: 350, h: 2600, rot: 90, color: '#eeebe5' },
       // LIVING — TV on the long east wall; sofa placed for ~2.5 m eye-to-screen (65" 4K)
       { type: 'tv', name: 'Low TV ledge + wall-mounted 65" TV', x: 14190, y: 3930, w: 1800, d: 360, h: 300, rot: 90, color: '#dcdcd9' },
       { type: 'sofa', style: 'soft', seats: 3, name: 'Plush 3-seater sofa', x: 11935, y: 3930, w: 2400, d: 1050, h: 760, rot: 270, color: '#e3e0da' }
