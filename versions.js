@@ -27,7 +27,7 @@
             rot 90 → back faces right · 180 → back faces bottom · 270 → back faces left
      style: 'soft' on a sofa = plush cloud-style cushions; seats: number of seat cushions
      wallbed {bedLength} — shown folded up; tap it in the viewer to fold it down
-     standdesk · monitor {arm: drop to desk mm} · officechair
+     cushion · standdesk · monitor {arm: drop to desk mm} · officechair
      type = bed | sofa | table | desk | chair | wardrobe | cabinet | shelf | counter
             | fridge | tv | rug | plant | lamp | box | wallbed | curtain | panel
 
@@ -58,7 +58,6 @@ window.BTO_VERSIONS = [
       // CURTAINS — full length, ceiling to floor. Bedrooms: blackout.
       { type: 'curtain', name: 'Blackout curtain – master, north window', x: 1930, y: 190, w: 2440, d: 60, h: 2600, rot: 0, open: 0.75, color: '#d4d2cd' },
       { type: 'curtain', name: 'Blackout curtain – bedroom 2', x: 4460, y: 190, w: 2280, d: 60, h: 2600, rot: 0, open: 0.75, color: '#d4d2cd' },
-      { type: 'curtain', name: 'Blackout curtain – bedroom 3', x: 7315, y: 190, w: 2170, d: 60, h: 2600, rot: 0, open: 0.75, color: '#d4d2cd' },
       { type: 'curtain', sheer: true, name: 'Sheer curtain – living (day)', x: 11795, y: 1320, w: 5150, d: 60, h: 2600, rot: 0, open: 0.35, color: '#fbfaf7' },
       { type: 'curtain', name: 'Dim-out curtain – living (night)', x: 11795, y: 1440, w: 5150, d: 60, h: 2600, rot: 0, open: 0.85, color: '#d8d6d1' },
       // FOYER — shoe cabinet filling the kitchen-side foyer wall end to end, floor to ceiling, flush and wall-matched; key tray hidden inside
@@ -79,6 +78,12 @@ window.BTO_VERSIONS = [
       { room: 'study', type: 'monitor', name: 'Partner – 27" monitor on arm', x: 6390, y: 2250, z: 900, w: 615, d: 40, h: 365, arm: 160, rot: 270 },
       { room: 'study', type: 'box', name: 'Keyboard', x: 6760, y: 2250, z: 743, w: 440, d: 140, h: 25, rot: 270, color: '#e6e6e3' },
       { room: 'study', type: 'officechair', name: 'Ergonomic chair (mesh, headrest)', x: 7300, y: 2250, w: 680, d: 680, h: 1250, rot: 90, color: '#8c9096' },
+      // Window seat for partner: built-in bench under the north window, desk end to cabinet, drawers below, thick cushion. Roller blind instead of curtain.
+      { room: 'study', type: 'cabinet', name: 'Window seat – built-in bench 172 × 45, drawers below', x: 7800, y: 325, w: 1720, d: 450, h: 420, rot: 0, color: '#eeebe5' },
+      { room: 'study', type: 'cushion', name: 'Seat cushion', x: 7800, y: 325, z: 420, w: 1700, d: 440, h: 100, rot: 0, color: '#d9d4cb' },
+      { room: 'study', type: 'cushion', name: 'Back cushion', x: 8570, y: 330, z: 520, w: 400, d: 140, h: 420, rot: 90, color: '#cfc8bd' },
+      { room: 'study', type: 'cushion', name: 'Throw pillow', x: 7150, y: 300, z: 520, w: 420, d: 130, h: 380, rot: 270, color: '#bfb7aa' },
+      { room: 'study', type: 'box', name: 'Roller blind (rolled up)', x: 7275, y: 140, z: 2230, w: 2000, d: 70, h: 70, rot: 0, color: '#e4e1db' },
       { room: 'study', type: 'wardrobe', name: 'Study cabinet – full length, floor to ceiling, closed', x: 8860, y: 1957, w: 3715, d: 400, h: 2600, rot: 90, color: '#eeebe5' },
       // LIVING — TV on the long east wall; sofa placed for ~2.5 m eye-to-screen (65" 4K)
       { type: 'tv', name: 'Low TV ledge + wall-mounted 65" TV', x: 14190, y: 3930, w: 1800, d: 360, h: 300, rot: 90, color: '#dcdcd9' },
